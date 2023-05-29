@@ -3,7 +3,7 @@
 
 ## [What Is In the Demo](https://github.com/Code420SW/UIOrchestratorDemo/wiki/What-Is-In-the-Demo)
 - ### [Authentication](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authentication)
-- ### [Authorization]
+- ### [Authorization](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authorization)
 - ### [Menu System]
 - ### [UI Orchestrator]
   - #### [Structure]
