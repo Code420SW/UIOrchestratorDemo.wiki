@@ -6,6 +6,6 @@
 - ### [Authorization](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authorization)
 - ### [Menu System](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Menu-System)
 - ### [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator)
-  - #### [Structure]
+  - ### [Structure](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Structure-of-the-UI-Orchestrator)
 
 ## Syncfusion
