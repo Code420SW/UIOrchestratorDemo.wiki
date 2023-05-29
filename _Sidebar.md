@@ -8,4 +8,4 @@
 - ### [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator)
   - ### [Structure](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Structure-of-the-UI-Orchestrator)
 
-## Syncfusion
+## Syncfusion(https://github.com/Code420SW/UIOrchestratorDemo/wiki/Syncfusion-Component-Library)
