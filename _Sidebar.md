@@ -5,7 +5,7 @@
 - ### [Authentication](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authentication)
 - ### [Authorization](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authorization)
 - ### [Menu System](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Menu-System)
-- ### [UI Orchestrator]
+- ### [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator)
   - #### [Structure]
 
 ## Syncfusion
