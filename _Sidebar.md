@@ -1,2 +1,2 @@
 # [Home](https://github.com/Code420SW/UIOrchestratorDemo/wiki)
-## [What Is In the Demo](https://github.com/Code420SW/UIOrchestratorDemo/wiki/What-Is-In-the-Demo)
+# [What Is In the Demo](https://github.com/Code420SW/UIOrchestratorDemo/wiki/What-Is-In-the-Demo)
