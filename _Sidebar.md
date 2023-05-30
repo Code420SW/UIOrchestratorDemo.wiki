@@ -5,7 +5,7 @@
 - ### [Authentication](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authentication)
 - ### [Authorization](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authorization)
 - ### [Menu System](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Menu-System)
-- ## [Theming]()
+- ## [Theming](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Theming)
 - ### [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator)
   - ### [Structure](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Structure-of-the-UI-Orchestrator)
   - ### [Component Types](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Component-Types)
