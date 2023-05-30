@@ -1,5 +1,6 @@
 ## [Home](https://github.com/Code420SW/UIOrchestratorDemo/wiki)
 - ### [Overview](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Overview)
+- ### [Security Considerations](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Security-Considerations)
 
 ## [What Is In the Demo](https://github.com/Code420SW/UIOrchestratorDemo/wiki/What-Is-In-the-Demo)
 - ### [Authentication](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authentication)
