@@ -1,1 +1,1 @@
-xxx
+This project uses the [Syncfusion](https://www.syncfusion.com/blazor-components)  component library. Why Syncfusion? Good capabilities, great support, and a [generous community license policy](https://www.syncfusion.com/products/communitylicense).
