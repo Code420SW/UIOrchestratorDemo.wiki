@@ -1,1 +1,1 @@
-Welcome to the UIOrchestratorDemo wiki!
+The UIOrchestratorDemo project demonstrates a series of techniques Code420 uses in its products to address security concerns arising from using Blazor Server to render web pages. 
