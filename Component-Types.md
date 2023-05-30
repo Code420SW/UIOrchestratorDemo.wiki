@@ -1,1 +1,1 @@
-xxx
+The project uses different classes of components ranging from the lowest level (a component from the [Syncfusion]() library) to the highest level (an Orchestrator Tab). The higher-level components are merely compositions of one or more lower-level components.
