@@ -1,1 +1,1 @@
-Welcome to the UIOrchestratorDemo wiki!
+Blazor is gaining popularity as a framework to render web applications leveraging the mature C# language, along with a rich collection of support libraries, to enable developers to deliver robust solutions. As with many web applications, Blazor renders single-page applications (SPA) utilizing the @page directives to facilitate navigation coupled with query parameters to pass data between otherwise disparate pages.
