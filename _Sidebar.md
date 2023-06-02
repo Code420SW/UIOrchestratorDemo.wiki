@@ -2,7 +2,7 @@
 - ### [Overview](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Overview)
 - ### [Security Considerations](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Security-Considerations)
 
-## [What Is )and is not) In the Demo](https://github.com/Code420SW/UIOrchestratorDemo/wiki/What-Is-(and-is-not)-In-the-Demo)
+## [What Is (and is not) In the Demo](https://github.com/Code420SW/UIOrchestratorDemo/wiki/What-Is-(and-is-not)-In-the-Demo)
 - ### [Authentication](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authentication)
 - ### [Authorization](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authorization)
 - ### [Menu System](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Menu-System)
