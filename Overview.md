@@ -1,4 +1,6 @@
-This project demonstrates one of the methods Code420 uses to improve security in its Blazor applications. There are many elements included in the demonstration but the primary focus is on security.
+Blazor is gaining popularity as a framework to render web applications leveraging the mature C# language and a rich collection of support libraries to enable developers to deliver robust solutions. Like many web applications, Blazor renders single-page applications (SPA) utilizing the @page directives to facilitate navigation and query parameters to pass data between otherwise disparate pages.
+
+This project demonstrates one of the methods Code420 uses to improve security in its Blazor applications. Many elements are included in the demonstration but the primary focus is security.
 
 
 
