@@ -13,7 +13,7 @@ The Blazor Server uses the Syncfusion Menu component to display menu items and t
 The Blazor Server initializes the menu system (see `MenuManager.InitializeMenusAsync` method) which executes the following actions:
 - Load the list of `MenuItemDefinitionDto` from the backend API (see `LoadMenuItemDefinitionsAsync`). Note that for the demo the `MenuItemDefinitionDto` objects are statically defined in the `MenuItemDefinitionsQueryHandler`.
 - Convert the `MenuItemDefinitionDto` to `OrchestratorMenuItem` objects (see `BuildRawMenu`).
-- Security-trim the menu items (see `ApplyPermissionsToRawMenu`). This is where the user's permissions are compared to the permissions required for menu items. If a user does not have sufficient permissions, the 'OrchestratorMenuItem.IsHidden' property is set to true. Also worth noting is that the Login and Logout menu items are trimmed as appropriate for the user's authentication state (don't show the Login menu item for an authenticated user).
+- Security-trim the menu items (see `ApplyPermissionsToRawMenu`). This is where the user's permissions are compared to the permissions required for menu items. If a user does not have sufficient permissions, the `OrchestratorMenuItem.IsHidden` property is set to true. Also worth noting is that the Login and Logout menu items are trimmed as appropriate for the user's authentication state (don't show the Login menu item for an authenticated user).
 - Convert the flat menus into hierarchical menus (see `BuildMenuHierarchy`).  
 
 Register callback
