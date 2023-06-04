@@ -2,7 +2,7 @@ There are many authentication providers available to developers ranging from the
 
 Code420 apps use an authentication provider that issues a JSON Web Token (JWT) when a user is authenticated. The JWT is valid for a short period of time and is issued a refresh token[^1]. The token is issued by the backend API and stored in Blazor Server (in the `UserCredentials` object). The JWT is not sent to the client browser since the Blazor Server SignalR channel isolated clients.
 
-The JWT contains two claims (other than the standard JWT claims). One contains a GUID representing the user ID. The second contains the permissions assigned to the user in an encoded format. These claims are immutable without invalidating the JWT[^2] meaning that even if the JWT is intercepted, it cannot be altered.
+The JWT contains two claims (other than the standard JWT claims). One contains a GUID representing the user ID. The second contains the permissions assigned to the user in an encoded format. (The permissions are present in the JWT so that the API endpoints can validate access control.) These claims are immutable without invalidating the JWT[^2] meaning that even if the JWT is intercepted, it cannot be altered.
 
 Key Security Mitigations:
 - The authentication API endpoint is accessed only by Blazor Server so that the ability to intercept the JWT is limited.
