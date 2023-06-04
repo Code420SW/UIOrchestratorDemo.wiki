@@ -26,4 +26,4 @@ The `MenuManager` has a callback handler (`Action<object> menuItemCallbackHandle
 When a menu item is selected the `MenuManager.menuItemCallbackHandler` is invoked. The Syncfusion Menu component's `ItemSelectedHandler` event callback handler will invoke this method
 
 #### Helper Methods
-Provide various helper methods
+The `MenuManager` provides a series of helper methods (e.g., `GetMenuItemTextFromMenuItemId` and `GetTabDefinitionFromMenuItemId`).
