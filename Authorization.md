@@ -8,5 +8,5 @@ The Blazor Server must query the backend to get key information about the authen
 
 In this demo there are two predefined credentials (accessall@test.com and permission1@test.com) which assign the AccessAll and Permission_1 permissions, respectively. Any other email address used to log into the demo will be assigned the Permission_2 permissions. All of this is mocked in the `UserLoginCommandHandler` method
 
-<br /><br /><br />
+<br /><br />
 [^1]: The tenant administrator defines the default role(s) for new users which encapsulate the default permissions.
