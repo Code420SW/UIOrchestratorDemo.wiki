@@ -1,5 +1,5 @@
 ### Overview
-The `MenuManager` object is responsible for maintaining the state of the menu system and is the primary access control system. The object is registered in DI as a scoped service (basically, a singleton for each client connection) and injected where needed.
+The `MenuManager` object is responsible for maintaining the state of the menu system and is the primary access control system. The object is registered in DI as a scoped service (basically, a singleton for each client connection) and injected in the UIOrchestrator.
 
 The menu system is treated as a business object. It is stored in a repository and retrieved using the backend API. In its raw form, the system is defined as a flat hierarchy in which each menu item contains the following properties (see `MenuItemDefinitionDto`):
 - A unique ID
