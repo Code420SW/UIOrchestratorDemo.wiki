@@ -17,7 +17,7 @@ The `UIOrchestrator` component initializes the menu system (see `MenuManager.Ini
 - Load the list of `MenuItemDefinitionDto` from the backend API (see `LoadMenuItemDefinitionsAsync`). Note that for the demo the `MenuItemDefinitionDto` objects are statically defined in the `MenuItemDefinitionsQueryHandler`.
 - Convert the `MenuItemDefinitionDto` objects to `OrchestratorMenuItem` objects (see `BuildRawMenu`).
 - Security-trim the menu items (see `ApplyPermissionsToRawMenu`). This is where the user's permissions are compared to the permissions required for menu items. If a user does not have sufficient permissions, the `OrchestratorMenuItem.IsHidden` property is set to true. Also worth noting is that the Login and Logout menu items are trimmed as appropriate for the user's authentication state (don't show the Login menu item for an authenticated user).
-- Convert the flat menus into hierarchical menus (see `BuildMenuHierarchy`). This is invoked to build the Sidebar and HorizontalMenu objects. The menu items selected into these objects are driven by the state of the `OrchestratorMenuItem.MenuItemScope` (which menu an items is displayed in) and `OrchestratorMenuItem.IsHidden` (is the user allowed to access the menu item).
+- Convert the flat menus into hierarchical menus (see `BuildMenuHierarchy`). This is invoked to build the Sidebar and HorizontalMenu objects. The menu items selected into these objects are determined by the state of the `OrchestratorMenuItem.MenuItemScope` (which menu an items is displayed in) and `OrchestratorMenuItem.IsHidden` (is the user allowed to access the menu item) properties.
 
 ### Additional Notes
 #### Callback Handler
