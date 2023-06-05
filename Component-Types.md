@@ -10,7 +10,7 @@ The following describes the different classes of components used in the project.
 
 - [Custom Components](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Custom-Components): These tend to be components based primarily on HTML/CSS. They may accept parameters that govern CSS styling (e.g., element size or color) and typically don't have any code behind them.
 
-- [UI Orchestrator Components](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator): These are composite components that are composed to create the UI Orchestrator.
+- [UI Orchestrator Components](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator-Components): These are composite components that are composed to create the UI Orchestrator.
 
 - [Orchestrator Tabs](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Orchestrator-Tabs): These are the functional equivalents to standard Blazor razor pages except they are not directly addressable. They are a composition of lower-level components and, as needed, interact with business objects.
 
