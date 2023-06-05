@@ -7,9 +7,13 @@
 - ### [Authorization](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Authorization)
 - ### [User Credentials](https://github.com/Code420SW/UIOrchestratorDemo/wiki/User-Credentials)
 - ### [Menu System](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Menu-System)
-- ## [Theming](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Theming)
+- ### [Theming](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Theming)
+- ### [Component Types](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Component-Types)
+  - ### [Base Components]()
+  - ### [Composite Components]()
+  - ### [Custom Components]()
 - ### [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator)
   - ### [Structure](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Structure-of-the-UI-Orchestrator)
-  - ### [Component Types](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Component-Types)
+  
 
 ## [Syncfusion](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Syncfusion-Component-Library)
