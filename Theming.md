@@ -13,9 +13,20 @@ Two themes (light and dark) are defined, using the standard colors, that contain
 When the user changes themes, the CSS variables are updated in `UIOrchestrator` and are cascaded down to all child components.
 
 ### Details
+As mentioned above, the themes define CSS variables that standardize the application's color scheme. The variables are injected in the root element of `UIOrchestrator` and are available to all child elements.
+
+Child elements (components) use the CSS variables to apply component styling. For example (taken from `UIOrchestratr.razor`):
+```
+    @* Set styling for the main element *@
+    .page__main {
+        background-color: var(--tab__container--bg);
+        color: var(--tab__container--fg);
+        overflow-y: auto;
+    }
+```
 
 ### Additional Notes
-The intent is to use the BEM (Block Element Modifier) naming convention for the CSS variables defined in the themes. The application of this naming style is imperfect. Apologies in advance for the inconsistencies.
+The intent is to use the BEM (Block Element Modifier) naming convention for the CSS variables defined in the themes. The application of this naming style is imperfect. Apologies in advance for the inconsistencies; this is a work on progress.
 
 <br /><br />
 [^1]: See [Component Types](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Component-Types) for details.
