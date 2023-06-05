@@ -1,6 +1,6 @@
 ### Overview
 
-### Hoe It Is Used
+### How It Is Used
 
 ### Details
 
