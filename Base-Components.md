@@ -26,6 +26,13 @@ An example of this concept is as follows (taken from the `ButtonBase` component)
         font-size: @IconFontSize;
     }
 ```
+The `masterCssSelector` is defined as `masterCssSelector = ((CssClass == string.Empty) ? "" : $".{ CssClass }.e-btn");`. So, if the `CssClass` parameter is set to "myclass" then the resulting rendered CSS is:
+```
+    @* To customize the icon for standard buttons *@
+    .myclass.e-btn .e-btn-icon {
+        font-size: @IconFontSize;
+    }
+```
 
 Base components expose all event callbacks from the underlying Syncfusion component. These are typically pass-throughs. There are a few cases where the base component will intercept a callback for a particular reason but will defer to the consumer's callback if defined. These are all well documented.
 
