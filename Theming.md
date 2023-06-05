@@ -13,7 +13,9 @@ Two themes (light and dark) are defined, using the standard colors, that contain
 When the user changes themes, the CSS variables are updated in `UIOrchestrator` and are cascaded down to all child components.
 
 ### Details
-As mentioned above, the themes define CSS variables that standardize the application's color scheme. The variables are injected in the root element of `UIOrchestrator` and are available to all child elements.
+Each theme is a dictionary containing standardized keys. The value associated with a key varies by theme but is an element in the standard color palette. Keys follow the BEM naming convention (see Additional Notes below). 
+
+The themes define CSS variables that standardize the application's color scheme. The variables are injected in the root element of `UIOrchestrator` and are available to all child elements.
 
 Child elements (components) use the CSS variables to apply component styling. For example (taken from `UIOrchestratr.razor`):
 ```
@@ -25,8 +27,10 @@ Child elements (components) use the CSS variables to apply component styling. Fo
     }
 ```
 
+A theme dictionary contains a key called `tab__container--bg`. This value is injected into the root element using `--tab__container--bg: @themeManager.GetThemeItem("tab__container--bg");` and is available to all child components.
+
 ### Additional Notes
-The intent is to use the BEM (Block Element Modifier) naming convention for the CSS variables defined in the themes. The application of this naming style is imperfect. Apologies in advance for the inconsistencies; this is a work on progress.
+The intent is to use the BEM ([Block Element Modifier](https://css-tricks.com/bem-101/)) naming convention for the CSS variables defined in the themes. The application of this naming style is imperfect. Apologies in advance for the inconsistencies; this is a work on progress.
 
 <br /><br />
 [^1]: See [Component Types](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Component-Types) for details.
