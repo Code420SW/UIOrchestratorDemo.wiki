@@ -8,11 +8,16 @@ The `ThemeManager` is responsible for managing the application theme colors. Whe
 ### How It Is Used
 The `ThemeManager` defines a standard set of colors (`ThemeManger.colorPalette` dictionary) used by the application which, in the demo, includes standard foreground, background, black, white, and two accent colors. For each color, a range of shades is defined (e.g., fg-100, fg-300, ... fg-900).
 
-Two themes (light and dark) are defined, using the standard colors, that contains the CSS variables used to apply standardized styling to the application. 
+Two themes (light and dark) are defined, using the standard colors, that contains the CSS variables used to apply standardized styling to the application. The `UIOrchestrator` Razor page injects the CSS variables into the root element[^2] so they are available to all child elements.
+
+When the user changes themes, the CSS variables are updated in `UIOrchestrator` and are cascaded down to all child components.
 
 ### Details
 
 ### Additional Notes
+The intent is to use the BEM (Block Element Modifier) naming convention for the CSS variables defined in the themes. The application of this naming style is imperfect. Apologies in advance for the inconsistencies.
 
 <br /><br />
 [^1]: See [Component Types](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Component-Types) for details.
+
+[^2]: One aspect of the demo is to demonstrate how to implement a single-URL application. The `UIOrchestrator` lives at the single-URL and containerizes all components.
