@@ -14,8 +14,14 @@ The parameters for base components are, to the maximum extent possible, as close
 - Providing extensive comments at the class level to explain what the component does, required parameters, and, in many cases, best practices
 - Providing extensive comments for all parameter
 - For CSS-related parameters, provides links to external sources for the underlying CSS type. For instance, the comment for the `IconFontSize` parameter, which maps to a CSS `font-size` parameter, will include a link to how the CSS `font-size` parameter works.
-- Default values for most parameters that, to the maximum extent possible, mimic the out-of-the-box settings for the underlying Syncfusion component. If a base component is used with the minimum number of parameters it will render with the same look and feel as the underlying Syncfusion component.
+- Default values for most parameters that, to the maximum extent possible, mimic the out-of-the-box settings for the underlying Syncfusion component. If a base component is used with the minimum number of parameters it will render with a similar look and feel as the underlying Syncfusion component.
 
 ### Details
+When two or more base components are rendered on the same page they can be styled independently or the same. For independent styling, their CSS classes must be isolated. This is achieved through the use of the components' `CssClass` parameters. A "master CSS selector" is created for each component based on the component's `CssClass` parameter. The master selector is then prepended to the standard Syncfusion `e-*` selectors to increase the specificity and, effectively, isolate the application of the CSS styling. If the `CssClass` parameter is left at its default value (typically `string.Empty`) then CSS isolation will not occur.
+
+Base components expose all event callbacks from the underlying Syncfusion component. These are typically pass-throughs. There are a few cases where the base component will intercept a callback for a particular reason but will defer to the consumer's callback if defined. These are all well documented.
+
+Base components expose a set of public methods the consumer can use to invoke a behavior. The exposed methods typically mimic public methods exposed by the underlying Syncfusion component. Some components expose addition methods. All methods are documented.
 
 ### Additional Notes
+None at this time.
