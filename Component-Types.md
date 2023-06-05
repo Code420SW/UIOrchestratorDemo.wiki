@@ -5,16 +5,15 @@ In this project, components are reusable artifacts that abstract away underlying
 
 The following describes the different classes of components used in the project.
 
-#### Base Components
+- [Base Components](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Base-Components): X
 
-#### Custom Components
+- [Composite Components](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Composite-Components): X
 
-#### Composite Components
+- [Custom Components](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Custom-Components): X
 
-#### UI Orchestrator Components
+- [UI Orchestrator Components](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator): X
 
-#### Orchestrator Tabs
-These are the functional equivalents to standard Blazor razor pages except they are not directly addressable. They are the composition of lower-level components and, as needed, interact with business objects.
+- [Orchestrator Tabs](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Orchestrator-Tabs): These are the functional equivalents to standard Blazor razor pages except they are not directly addressable. They are a composition of lower-level components and, as needed, interact with business objects.
 
 
 
