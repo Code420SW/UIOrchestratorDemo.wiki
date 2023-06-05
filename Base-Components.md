@@ -19,6 +19,14 @@ The parameters for base components are, to the maximum extent possible, as close
 ### Details
 When two or more base components are rendered on the same page they can be styled independently or the same. For independent styling, their CSS classes must be isolated. This is achieved through the use of the components' `CssClass` parameters. A "master CSS selector" is created for each component based on the component's `CssClass` parameter. The master selector is then prepended to the standard Syncfusion `e-*` selectors to increase the specificity and, effectively, isolate the application of the CSS styling. If the `CssClass` parameter is left at its default value (typically `string.Empty`) then CSS isolation will not occur.
 
+An example of this concept is as follows (taken from the `ButtonBase` component):
+```
+    @* To customize the icon for standard buttons *@
+    @(masterCssSelector) .e-btn-icon {
+        font-size: @IconFontSize;
+    }
+```
+
 Base components expose all event callbacks from the underlying Syncfusion component. These are typically pass-throughs. There are a few cases where the base component will intercept a callback for a particular reason but will defer to the consumer's callback if defined. These are all well documented.
 
 Base components expose a set of public methods the consumer can use to invoke a behavior. The exposed methods typically mimic public methods exposed by the underlying Syncfusion component. Some components expose addition methods. All methods are documented.
