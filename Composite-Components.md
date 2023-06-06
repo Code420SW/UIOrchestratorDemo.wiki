@@ -13,11 +13,13 @@ Three parameters are exposed related to the child `ToolTipBase` component that s
 
 The `CssClass` parameter ties the `ButtonBase` and `ToolTipBase` components together. It is used to set the CSS class for the button and designate it as the tooltip's target.
 
-
+<br />
 #### HelpDialog Component
 
+<br />
 #### UserLoginEmailHelp Component
 
+<br />
 ### Details
 Composite components are what you want them to be. At Code420 we follow some simple guidelines:
 - A composite component exposes very few parameters. We do not replicate the parameters or methods exposed by the child components. Just the ones that are meaningful to the use of the composite component.
