@@ -31,7 +31,9 @@ The `CssClass` parameter ties the `ButtonBase` and `ToolTipBase` components toge
 #### HelpDialog Component
 The `HelpDialog` component is composed of a single `DialogBoxBase` component used to render a dialog box extended help information. An example of its usage is described below.
 
-This is considered a composite component because it standardizes the structure of the CSS classes used in the dialog's content. Five parameters are exposed which control the dialog's parent element, the content of the header, body, and footer section, and a suffix that is appended to the CSS selectors to provide isolation.
+This is considered a composite component because it standardizes the structure of the CSS classes used in the dialog's content that applies consistent styling to all help dialogs in the application. 
+
+Five parameters are exposed which control the dialog's parent element, the content of the header, body, and footer section, and a suffix that is appended to the CSS selectors to provide isolation.
 
 Otherwise, this is a simple component.
 
