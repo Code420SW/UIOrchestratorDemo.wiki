@@ -69,7 +69,7 @@ The important thing to note is the use of the `CssClassSuffix` parameter passed 
    </div>
 ```
 
-These CSS root class names are used in the `<style /> section of the `HelpDialog` component:
+These CSS root class names are used in the `<style />` section of the `HelpDialog` component:
 
 ```
     @($".card__{ CssClassSuffix }") {
