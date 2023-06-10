@@ -21,5 +21,5 @@ The [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Or
 
 
 [^1] [Hassan Habib - The Standard - Brokers](https://github.com/hassanhabib/The-Standard/blob/master/1.%20Brokers/1.%20Brokers.md#10-introduction)<br />
-[^2] [Hassan Habib - The Standard - Services](https://github.com/hassanhabib/The-Standard/blob/master/1.%20Brokers/1.%20Brokers.md#10-introduction)
-[^3] [Hassan Habib - The Standard - Orchestrators](https://github.com/hassanhabib/The-Standard/blob/master/1.%20Brokers/1.%20Brokers.md#10-introduction)
+[^2] [Hassan Habib - The Standard - Services](https://github.com/hassanhabib/The-Standard/blob/master/1.%20Brokers/1.%20Brokers.md#10-introduction)<br />
+[^3] [Hassan Habib - The Standard - Orchestrators](https://github.com/hassanhabib/The-Standard/blob/master/1.%20Brokers/1.%20Brokers.md#10-introduction)<br />
