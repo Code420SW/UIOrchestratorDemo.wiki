@@ -48,7 +48,7 @@ See the `UserLogin` Orchestrator Tab component which renders the `UserLoginEmail
     />
 ```
 
-The component is rendered on the `UserLogin` Orchestrator Tab adjacent to the Email textbox. The `HelpButton` is rendered and, when hovered, a tooltip is displayed. The tooltip contains a button that, when clicked, renders the `HelpDialog`.
+The component is rendered on the `UserLogin` Orchestrator Tab adjacent to the Email textbox. The `HelpButton` is rendered and, when hovered, a tooltip is displayed. The tooltip contains a "Learn More" button that, when clicked, renders the `HelpDialog`.
 
 The important thing to note is the use of the `CssClassSuffix` parameter passed to the `UserLoginEmailHelp` component. The string value is used as a suffix to the standardized CSS class prefixes used in the `ContentFragment` RenderFragment parameter of the `HelpDialog` definition within the `UserLoginEmailHelp` component (HTML sections collapsed for brevity):
 
