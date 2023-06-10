@@ -69,6 +69,20 @@ The important thing to note is the use of the `CssClassSuffix` parameter passed 
    </div>
 ```
 
+These CSS root class names are used in the `<style /> section of the `HelpDialog` component:
+
+```
+    @($".card__{ CssClassSuffix }") {
+        padding: 0.75em 1em;
+        background-color: var(--dialog-help__background-color);
+    }
+
+    @($".card-section__{ CssClassSuffix }") {
+        padding: 0 1em 0.75em 1em;
+        background-color: var(--dialog-help__background-color);
+    }
+```
+
 ### Details
 Composite components are what you want them to be. At Code420 we follow some simple guidelines:
 - A composite component exposes very few parameters. We do not replicate the parameters or methods exposed by the child components. Just the ones that are meaningful to the use of the composite component.
