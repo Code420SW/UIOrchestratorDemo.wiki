@@ -15,7 +15,6 @@
   - ### [UI Orchestrator Components](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator-Components)
   - ### [Orchestrator Tabs](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Orchestrator-Tabs)
 - ### [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator)
-  - ### [Structure](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Structure-of-the-UI-Orchestrator)
   
 
 ## [Syncfusion](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Syncfusion-Component-Library)
