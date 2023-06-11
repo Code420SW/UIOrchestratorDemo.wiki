@@ -4,7 +4,27 @@ The [Security Considerations](https://github.com/Code420SW/UIOrchestratorDemo/wi
 The Orchestrator Tabs compose the meat of the application. They are just like any other page except they lack the `@page` directive for addressability. Instead, they are addressed through the [Menu System](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Menu-System), and since the menus are security-trimmed against the user permissions, access to the Orchestrator Tabs is security-trimmed.
 
 ### How It Is Used
+Orchestrator Tabs are similar to standard razor pages. 
+
+They ARE/DO:
+- Stand-alone razor pages
+- Encapsulate HTML, CSS, and child components
+- Utilize `@code` directives or support code-behind
+- Encapsulate all child functions (e.g., if the tab is a list of all customers with the option to edit one, the tab will use a child component--perhaps a dialog box--for editing).
+
+They ARE NOT/DO NOT:
+- Use `@page` directives for addressability
+- Use `NavigationManager` to navigate to another Orchestrator Tab
+
+Orchestrator Tab in the demo MUST:
+- Accept an `OrchestratorRef` parameter which is cascaded from the parent `UIOrchestratorTabManager`.
+- Accept the `MenuItemId` parameter which is injected in the RenderFragment that defines the Orchestrator Tab (see below).
 
 ### Details
+Orchestrator Tabs are what you want them to be as long as the guidelines above are met. Making them available for use is straightforward. The following describes the process:
+- The menu system starts with a collection of `MenuItemDefinitionDto` objects. The object's `MenuItemComponentName` property contains the path to the associated Orchestrator Tab. This path is relative to the base path defined in `UIOrchestratorConstants.OrchestratorTabBaseNamespace`.
+- The `MenuManager` converts the collection of 'MenuItemDefinitionDto` objects into a collection of `OrchestratorMenuItem` objects which contain a `TabDefinition` object.
+- The `TabDefinition` object has a `ContentTemplate` parameter which is a RenderFragment containing the full definition of the Orchestrator Tab.
+- The RenderFragment is constructed in the `MenuManager.BuildRawMenu` method which concatonates the base and relative paths to get a full reference to the Orchestrator Tab. The reference is used, along with the `MenuItemDefinitionDto.MenuItemId`, to build the RenderFragment (see `MenuManager.RenderComponent` method) which injects the `MenuItemDefinitionDto.MenuItemId` as the `MenuItemId` parameter for the Orchestrator Tab.
 
 ### Additional Notes
