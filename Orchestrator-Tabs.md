@@ -23,7 +23,7 @@ Orchestrator Tab in the demo MUST:
 ### Details
 Orchestrator Tabs are what you want them to be as long as the guidelines above are met. Making them available for use is straightforward. The following describes the process:
 - The menu system starts with a collection of `MenuItemDefinitionDto` objects. The object's `MenuItemComponentName` property contains the path to the associated Orchestrator Tab. This path is relative to the base path defined in `UIOrchestratorConstants.OrchestratorTabBaseNamespace`.
-- The `MenuManager` converts the collection of 'MenuItemDefinitionDto` objects into a collection of `OrchestratorMenuItem` objects which contain a `TabDefinition` object.
+- The `MenuManager` converts the collection of `MenuItemDefinitionDto` objects into a collection of `OrchestratorMenuItem` objects which contain a `TabDefinition` object.
 - The `TabDefinition` object has a `ContentTemplate` parameter which is a RenderFragment containing the full definition of the Orchestrator Tab.
 - The RenderFragment is constructed in the `MenuManager.BuildRawMenu` method which concatonates the base and relative paths to get a full reference to the Orchestrator Tab. The reference is used, along with the `MenuItemDefinitionDto.MenuItemId`, to build the RenderFragment (see `MenuManager.RenderComponent` method) which injects the `MenuItemDefinitionDto.MenuItemId` as the `MenuItemId` parameter for the Orchestrator Tab.
 
