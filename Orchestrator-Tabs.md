@@ -27,4 +27,6 @@ Orchestrator Tabs are what you want them to be as long as the guidelines above a
 - The `TabDefinition` object has a `ContentTemplate` parameter which is a RenderFragment containing the full definition of the Orchestrator Tab.
 - The RenderFragment is constructed in the `MenuManager.BuildRawMenu` method which concatonates the base and relative paths to get a full reference to the Orchestrator Tab. The reference is used, along with the `MenuItemDefinitionDto.MenuItemId`, to build the RenderFragment (see `MenuManager.RenderComponent` method) which injects the `MenuItemDefinitionDto.MenuItemId` as the `MenuItemId` parameter for the Orchestrator Tab.
 
+At this point, the menu system contains a fully defined Orchestrator Tab RenderFragment which, when the menu item is selected, will cause the tab to be rendered in the Tab Manager. Note that a menu item may not contain an Orchestrator Tab. This is discussed further [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator) section.
+
 ### Additional Notes
