@@ -33,5 +33,5 @@ At this point, the menu system contains a fully defined Orchestrator Tab RenderF
 The demo contains four Orchestrator Tabs each demonstrating some basic concepts:
 - `UserLoginTab`: A functional page that acquires user credentials and authenticates the user.
 - `DummyTab`: A do-nothing page that renders simple HTML and contains no code (other than the requisite `MenuItemId` parameter which is not used).
-- `FavoritesMenuTab`: Demonstrated a more complicated HTML/CSS application. It renders the menu system as "favorites" menu. The only code-behind handles menu selection events.
+- `FavoritesMenuTab`: Demonstrates a more complicated HTML/CSS application. It renders the menu system as a "favorites" menu. The only code-behind handles menu selection events.
 - `ConfigurationTab`: Demonstrates the use of an Orchestrator Tab encapsulating additional tabs by rendering a child Tab Manager. There may be cases where an Orchestrator Tab has "sub-pages" and, since an Orchestrator Tab must be a stand-alone entity, this is one method for handling sub-pages. It should be noted that there are other techniques for handling sub-pages. For instance a multi-part wizard-like element. This concept is not included in the demo but can be added if there is any interest. One other aspect of the `ConfigurationTab` is its use of CSS isolation for styling.
