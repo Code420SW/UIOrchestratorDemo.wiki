@@ -46,4 +46,4 @@ Since the `UIOrchestrator` is already using MediatR it is fair to consider repla
 One could argue against the use of the MediatR command request/handler in the `UserLogoutHandlerAsync`. In the demo, the handler simply invokes the [User Credentials](https://github.com/Code420SW/UIOrchestratorDemo/wiki/User-Credentials) `LogoutUser` method which could be invoked directly from the `UserLogoutHandlerAsync` method. However, if additional business logic is required when the user logs out then using MediatR would be the better choice. Up to you.
 
 - Improve handling of routing menu item callbacks<br />
-
+When a menu item is selected the associated callback handler is invoked. All menu items share the component's `MenuItemCallbackHandlerAsync` method which uses a `switch` statement to invoke the callback handler specific to a menu item. This can be improved by building a `Dictionary<string, Action<object>>` which will lookup the correct method to invoke for a particular menu item by its `OrchestratorMenuItem.ItemId`. This would have to exist in the scope of the `UIOrchestrator` since the `Action<object>` methods would also exist in the component.
