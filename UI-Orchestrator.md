@@ -7,10 +7,6 @@ The `UIOrchestrator` page is the only addressable page in the application. It li
 - Overrides the `:root` HTML element to define the CSS variables from the [Theme Manager](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Theming). These variables are available to all child components for styling.
 
 ### How It Is Used
-
-### Details
-
-1. Overview<br />
 The component is responsible for managing all events from and interactions between child components. It does not contain any business logic. The following summarizes these responsibilities:
    - The component is responsible for creating the layout of the page and populating the child components in the proper HTML elements of the layout.
    - All provided services are initialized when the component is initialized.
@@ -18,18 +14,20 @@ The component is responsible for managing all events from and interactions betwe
    - A series of public methods (queries) are provided so child components can get information about another child component (e.g., the opened/closed state of the Sidebar).
    - A series of private methods that handle certain events (e.g., the user's authentication state has changed, and the user selected a menu item).
 
-2. Page Layout
+### Details
+
+1. Page Layout
    - The `MainLayout` provides the page div for the application and establishes a grid on the page div consisting of three row with one column each.The page div height is set to 100vh meaning it will fill the entire page. The grid rows are defined as `auto, 1fr, auto` meaning the top and bottom rows will be sized based on their contents and the center row will consume the balance of the space.
 
    - The `UIOrchestrator` component populates the grid rows with its header, main, and footer HTML elements. These elements are containers for other components. The Orchestrator provides basic CSS styling for the HTML elements which should be used to provide basic styling (e.g., height, background, and borders). Note that the child components should provide their own styling.
 
-3. Provided Services
+2. Provided Services
    - [Theme Manager](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Theming): Provides access to the application themes which are injected in the page's HTML `:root` element.
    - [Menu Manager](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Menu-System): Provides access to the security-trimmed menu definitions used by the child menu components.
    - CSS Utilities: A small collection of JavaScript methods.
    - [MediatR](https://github.com/jbogard/MediatR): The well-known library used to support CQRS capabilities
 
-4. Operational Flow
+3. Operational Flow
    - Startup: When the component is initially loaded, the Menu Manager and Theme Manager are initialized. After that, the `UserLoginTab` Orchestrator Tab is loaded in the Tab Manager.
 
    - Operating: The following events are handled by the `UIOrchestrator`:
@@ -48,4 +46,4 @@ Since the `UIOrchestrator` is already using MediatR it is fair to consider repla
 One could argue against the use of the MediatR command request/handler in the `UserLogoutHandlerAsync`. In the demo, the handler simply invokes the [User Credentials](https://github.com/Code420SW/UIOrchestratorDemo/wiki/User-Credentials) `LogoutUser` method which could be invoked directly from the `UserLogoutHandlerAsync` method. However, if additional business logic is required when the user logs out then using MediatR would be the better choice. Up to you.
 
 - Improve handling of routing menu item callbacks<br />
-XXX
+
