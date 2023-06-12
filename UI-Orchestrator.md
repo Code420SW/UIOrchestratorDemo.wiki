@@ -40,9 +40,12 @@ The component is responsible for managing all events from and interactions betwe
 
 ### Additional Notes
 There are aspects of the `UIOrchestrator` component in the demo that could be rationalized.
-- Use pub/sub messaging instead of public methods (commands and queries)<br />
-XXX
+
+- Use pub/sub messaging instead of public methods (commands)<br />
+Since the `UIOrchestrator` is already using MediatR it is fair to consider replacing the public methods (commands) by having the child components publish events about a change in their state and having interested parties subscribe to the events of interest. This would certainly decouple the components. However, given the static nature of the number of child components it seems like overkill. Though, if the UI becomes more dynamic (child components are loaded/unloaded during the application lifecycle), this approach would gain merit.
+
 - Use of MediatR in `UserLogoutHandlerAsync` method<br />
-XXX
+One could argue against the use of the MediatR command request/handler in the `UserLogoutHandlerAsync`. In the demo, the handler simply invokes the [User Credentials](https://github.com/Code420SW/UIOrchestratorDemo/wiki/User-Credentials) `LogoutUser` method which could be invoked directly from the `UserLogoutHandlerAsync` method. However, if additional business logic is required when the user logs out then using MediatR would be the better choice. Up to you.
+
 - Improve handling of routing menu item callbacks<br />
 XXX
