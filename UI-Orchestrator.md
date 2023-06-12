@@ -15,7 +15,11 @@ The `UIOrchestrator` page is the only addressable page in the application. It li
 
    - The `UIOrchestrator` component populates the grid rows with its header, main, and footer HTML elements. These elements are containers for other components. The Orchestrator provides basic CSS styling for the HTML elements which should be used to provide basic styling (e.g., height, background, and borders). Note that the child components should provide their own styling.
 
-2. XXX
+2. Provided Services
+   - [Theme Manager](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Theming): Provides access to the application themes which are injected in the page's HTML `:root` element.
+   - [Menu Manager](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Menu-System): Provides access to the security-trimmed menu definitions used by the child menu components.
+   - CSS Utilities: A small collection of JavaScript methods.
+   - [MediatR](https://github.com/jbogard/MediatR): The well-known library used to support CQRS capabilities
 
 3. XXX
 
