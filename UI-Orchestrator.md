@@ -11,6 +11,12 @@ The `UIOrchestrator` page is the only addressable page in the application. It li
 ### Details
 
 1. Overview
+The component is responsible for managing all events from and interactions between child components. It does not contain any business logic. The following summarizes these responsibilities:
+   - The component is responsible for creating the layout of the page and populating the child components in the proper HTML elements of the layout.
+   - All provided services are initialized when the component is initialized.
+   - The component provides a set of public methods (commands) the child components will invoke when an event occurs in a child component (e.g., the user clicks the Sidebar Button to change the opened/closed state of the Sidebar).
+   - A series of public methods (queries) are provided so child components can get information about another child component (e.g., the opened/closed state of the Sidebar).
+   - A series of private methods that handle certain events (e.g., the user's authentication state has changed, and the user selected a menu item).
 
 2. Page Layout
    - The `MainLayout` provides the page div for the application and establishes a grid on the page div consisting of three row with one column each.The page div height is set to 100vh meaning it will fill the entire page. The grid rows are defined as `auto, 1fr, auto` meaning the top and bottom rows will be sized based on their contents and the center row will consume the balance of the space.
