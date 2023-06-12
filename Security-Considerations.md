@@ -23,3 +23,5 @@ Open Policy Agent
 https://portswigger.net/web-security/access-control
 
 https://portswigger.net/web-security/access-control/idor
+
+https://portswigger.net/web-security/jwt
