@@ -39,4 +39,10 @@ The component is responsible for managing all events from and interactions betwe
       - Processing a menu item selection
 
 ### Additional Notes
-Use pub/sub
+There are aspects of the `UIOrchestrator` component in the demo that could be rationalized.
+- Use pub/sub messaging instead of public methods (commands and queries)<br />
+XXX
+- Use of MediatR in `UserLogoutHandlerAsync` method<br />
+XXX
+- Improve handling of routing menu item callbacks<br />
+XXX
