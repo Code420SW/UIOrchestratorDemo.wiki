@@ -10,7 +10,7 @@ The `UIOrchestrator` page is the only addressable page in the application. It li
 
 ### Details
 
-1. Overview
+1. Overview<br />
 The component is responsible for managing all events from and interactions between child components. It does not contain any business logic. The following summarizes these responsibilities:
    - The component is responsible for creating the layout of the page and populating the child components in the proper HTML elements of the layout.
    - All provided services are initialized when the component is initialized.
