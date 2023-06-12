@@ -19,3 +19,5 @@ security test tools
 penetration test tools - won't find IDORs
 
 Open Policy Agent
+
+https://portswigger.net/web-security/access-control/idor
