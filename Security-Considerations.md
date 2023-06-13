@@ -1,7 +1,7 @@
 ### Overview
 Security in web applications is an ever-changing battle. At Code420, the security of our SaaS applications is always top-of-mind. Our clients expect the applications they use to secure their data from unauthorized access. There are numerous security and penetration test tools out there that surface many issues. However, they are less able to detect Broken Access Control--and, more specifically, Insecure Direct Object Reference (IDOR)--issues.
 
-The main point of this demo is to demonstrate techniques to mitigate IDOR issues but, not far behind, are data-leak issues which are also touched on.
+The main point of this demo is to demonstrate techniques to mitigate IDOR issues but, not far behind, are data-leak issues which are also touched on. This is not to say that Code420 are security experts. We do what we can to protect our clients with an eye on evolving mitigation strategies as required.
 
 ### Demo Application Structure
 As mentioned earlier, the demo application uses the Backend for Frontend (BFF) pattern.
@@ -26,14 +26,13 @@ This leads to another aspect of the demo. There are no page navigations. The UIO
 
 The greater risk around data leaks is fully in the hands of the developer. Simply put, don't send data to the client that it doesn't need to know. 
 
+### Broken Access Control
+The [Open Worldwide Application Security Project (OWASP)](https://owasp.org/about/) is an open community dedicated to enabling organizations to conceive, develop, acquire, operate, and maintain applications that can be trusted. Their mission statement is: No more insecure software.
+
+Periodically OWASP publishes their [Top 10 Web Application Security Risks](https://owasp.org/www-project-top-ten/) survey. In the 2021 survey the Broken Access Control category jumped to the top of the list.
 
 
-
-
-
-
-
-
+<img width="468" alt="QWASP Top 10" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/eecfc835-0967-4abf-a7bc-8fed727742a5">
 
 
 
