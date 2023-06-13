@@ -38,7 +38,7 @@ The [Open Worldwide Application Security Project (OWASP)](https://owasp.org/abou
 
 Periodically OWASP publishes their [Top 10 Web Application Security Risks](https://owasp.org/www-project-top-ten/) survey. In the 2021 survey the Broken Access Control category jumped to the top of the list.
 
-<img width="600" alt="QWASP Top 10" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/eecfc835-0967-4abf-a7bc-8fed727742a5">
+<img width="600" alt="OWASP Top 10" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/eecfc835-0967-4abf-a7bc-8fed727742a5">
 
 This is a broad category covering 34 dimensions. PortSwigger is another source of security information. They cover Broken Access Control in simpler terms here: [Access control vulnerabilities and privilege escalation](https://portswigger.net/web-security/access-control).
 
@@ -68,6 +68,20 @@ With horizontal access controls, different users have access to a subset of reso
 Code420 applications support multiple tenants either in a shared or stand-alone database. A user can only access the data associated with the tenant (or tenant hierarchy) to which they are assigned. Tenant access is enforced by the API based on the GUID identifying the user.
 
 This is not part of the demo. It is mentioned here because of the consideration it should be given in your application.
+
+***
+
+### Insecure Direct Object Reference (IDOR)
+This is the fuzziest and less commonly addressed vulnerability since it pits the creativity of the attacker to construct something from the data elements exposed by the client. These elements include:
+- code
+- tokens
+- items saved to the browser store
+- component data
+
+Here is a mind map of all types of IDOR attack techniques:
+![IDOR Techniques](https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/8c790e05-dd56-4d6b-9b6f-ded74740cbb3)
+<img width="600" alt="IDOR Techniques" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/8c790e05-dd56-4d6b-9b6f-ded74740cbb3">
+
 
 
 
