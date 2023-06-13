@@ -3,6 +3,8 @@ Security in web applications is an ever-changing battle. At Code420, the securit
 
 The main point of this demo is to demonstrate techniques to mitigate IDOR issues but, not far behind, are data-leak issues which are also touched on. This is not to say that Code420 are security experts. We do what we can to protect our clients with an eye on evolving mitigation strategies as required.
 
+***
+
 ### Demo Application Structure
 As mentioned earlier, the demo application uses the Backend for Frontend (BFF) pattern.
 - The client (browser) connects to the BFF (Blazor Server)
@@ -12,6 +14,8 @@ As mentioned earlier, the demo application uses the Backend for Frontend (BFF) p
 The security concerns addressed by the demo lie between the client and BFF. It is assumed that since the developer has full control over the deployment of the BFF and API, they can easily harden against security issues. The same cannot be said about the client-BFF relationship: data sent to the client is no longer in the application's control.
 
 Fair warning: Some of the following is opinionated.
+
+***
 
 ### Data Leaks
 This topic applies to both platform selection and how data is exposed to the client. 
@@ -25,6 +29,8 @@ One of the advantages of using Blazor Server in the BFF patterns is that tokens 
 This leads to another aspect of the demo. There are no page navigations. The UIOrchestrator is the sole addressable page in the application and containerizes non-addressable (lacks `@page` directives) razor pages.
 
 The greater risk around data leaks is fully in the hands of the developer. Simply put, don't send data to the client that it doesn't need to know. 
+
+***
 
 ### Broken Access Control
 The [Open Worldwide Application Security Project (OWASP)](https://owasp.org/about/) is an open community dedicated to enabling organizations to conceive, develop, acquire, operate, and maintain applications that can be trusted. Their mission statement is: No more insecure software.
