@@ -79,7 +79,7 @@ This is the fuzziest and less commonly addressed vulnerability since it pits the
 - component data
 
 Here is a mind map of all types of IDOR attack techniques:
-<img width="600" alt="IDOR Techniques" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/8c790e05-dd56-4d6b-9b6f-ded74740cbb3">
+<img width="700" alt="IDOR Techniques" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/8c790e05-dd56-4d6b-9b6f-ded74740cbb3">
 <br />[Source](https://xmind.app/m/CSKSWZ/#) 
 
 
