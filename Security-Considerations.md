@@ -1,47 +1,38 @@
-broken access control
+### Overview
+Security in web applications is an ever-changing battle. At Code420, the security of our SaaS applications is always top-of-mind. Our clients expect the applications they use to secure their data from unauthorized access. There are numerous security and penetration test tools out there that surface many issues. However, they are less able to detect Broken Access Control--and, more specifically, Insecure Direct Object Reference (IDOR)--issues.
 
-https://www.youtube.com/watch?v=dtbBxa09Fxk&t=231s
+The main point of this demo is to demonstrate techniques to mitigate IDOR issues but, not far behind, are data-leak issues which are also touched on.
 
-IDOR- Insecure Direct Object Reference
+### Demo Application Structure
+As mentioned earlier, the demo application uses the Backend for Frontend (BFF) pattern.
+- The client (browser) connects to the BFF (Blazor Server)
+- The BFF relies on backend APIs to manage all business aspects of the application
+- The API relies on additional external APIs as needed to support the business logic
 
-BOLA - Broken Object Level Access -- same as IDOR
+The security concerns addressed by the demo lie between the client and BFF. It is assumed that since the developer has full control over the deployment of the BFF and API, they can easily harden against security issues. The same cannot be said about the client-BFF relationship: data sent to the client is no longer in the application's control.
 
-Very common for an application to have an authorization flaw somewhere
+Fair warning: Some of the following is opinionated.
 
-Bringing too much data to the browser
+### Data Leaks
+This topic applies to both platform selection and how data is exposed to the client. 
 
-Access to logs
+Blazor Webassembly is a great platform when a constant connection to backend services is not needed or renders the application unusable. The downside is the codebase is sent to the client and therefore is vulnerable to malicious actors. Moreover, some sort of token is required to validate the conversation with the backend services. Try as they may, tokens are not immutable.
 
-https://xmind.app/m/CSKSWZ/#
+One of the advantages of using Blazor Server in the BFF patterns is that tokens are not required. SignalR is typically used and the server authenticates the channel. From [Secure ASP.NET Core Blazor Server apps](https://learn.microsoft.com/en-us/aspnet/core/blazor/security/server/?view=aspnetcore-7.0&tabs=visual-studio):
 
-security test tools
+> Blazor Server differs from a traditional server-rendered web apps that make new HTTP requests with cookies on every page navigation. Authentication is checked during navigation events. However, cookies aren't involved. Cookies are only sent when making an HTTP request to a server, which isn't what happens when the user navigates in a Blazor Server app. During navigation, the user's authentication state is checked within the Blazor circuit.
 
-penetration test tools - won't find IDORs
+The greater risk around data leaks is fully in the hands of the developer. Simply put, don't send data to the client that it doesn't need to know. 
 
-Open Policy Agent
 
-https://portswigger.net/web-security/access-control
 
-https://portswigger.net/web-security/access-control/idor
 
-https://portswigger.net/web-security/jwt
 
-Impacts of IDOR Vulnerability
-Exposure of Confidential Information: When the attacker will have control over your account via this vulnerability, it is obvious that an attacker will be able to come across your personal information.
-Authentication Bypass: As the attacker can have access to millions of accounts with this vulnerability, it will be a type of Authentication bypass mechanism.
-Alteration of Data: An attacker may have privileges to access your data and alter it. By this, an attacker may have permission to make changes to your data, which may lead to the manipulation of records.
-Account Takeover: While an attacker may have multiple access to user accounts just by changing the “UID” values, this will lead to account takeover vulnerability. When one vulnerability leads to another vulnerability(like in this case), It is known as the Chaining of BUGS.
-Remediation of IDOR Vulnerability 
-Developers should avoid displaying private object references such as keys or file names.
-Validation of Parameters should be properly implemented.
-Verification of all the Referenced objects should be done.
-Tokens should be generated in such a way that they should only be mapped to the user and should not be public.
-Use random identifiers so that it will be a little bit hard to guess for attackers. 
-Validation of user input should be properly implemented.
 
-https://owasp.org/www-project-top-ten/
 
-https://owasp.org/Top10/A01_2021-Broken_Access_Control/
+
+
+
 
 
 
