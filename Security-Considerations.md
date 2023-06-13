@@ -65,6 +65,6 @@ With horizontal access controls, different users have access to a subset of reso
 
 
 
-
+<br /><br /><br />
 [^1] In Code420 parlance, permissions are what govern access control. Roles are a collection of permissions that can be predefined by an administrator to facilitate bulk assignment of permissions to a user. Our applications do not use roles for access control.
 
