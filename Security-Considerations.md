@@ -10,6 +10,7 @@ As mentioned earlier, the demo application uses the Backend for Frontend (BFF) p
 - The client (browser) connects to the BFF (Blazor Server)
 - The BFF is responsible for UI-related concerns and relies on backend APIs to manage all business aspects of the application
 - The API relies on additional external APIs as needed to support the business logic
+- Each BFF session (one per client) stores a JSON Web Token (JWT) reflecting an authenticated user's permission.
 
 The security concerns addressed by the demo lie between the client and BFF. It is assumed that since the developer has full control over the deployment of the BFF and API, they can easily harden against security issues. The same cannot be said about the client-BFF relationship: data sent to the client is no longer in the application's control.
 
@@ -26,7 +27,7 @@ One of the advantages of using Blazor Server in the BFF patterns is that tokens 
 
 > Blazor Server differs from a traditional server-rendered web apps that make new HTTP requests with cookies on every page navigation. Authentication is checked during navigation events. However, cookies aren't involved. Cookies are only sent when making an HTTP request to a server, which isn't what happens when the user navigates in a Blazor Server app. During navigation, the user's authentication state is checked within the Blazor circuit.
 
-This leads to another aspect of the demo. There are no page navigations. The UIOrchestrator is the sole addressable page in the application and containerizes non-addressable (lacks `@page` directives) razor pages. That means that the BFF does not send any tokens to the client...one less attack vector.
+This leads to another aspect of the demo. There are no page navigations. The UIOrchestrator is the sole addressable page in the application and containerizes non-addressable (lacks `@page` directives) razor pages. That means that the BFF does not send any tokens to the client. The JWT associated with a client is stored on the BFF and used to validate the conversation between the BFF and the API.
 
 The greater risk around data leaks is fully in the hands of the developer. Simply put, don't send data to the client that it doesn't need to know. 
 
@@ -57,10 +58,16 @@ This is a valid approach but is somewhat inflexible since the roles, whether sta
 
 In the demo you will see that access to resources is gated by a set of permissions[^1] assigned to the authenticated user. These permissions are used to security-trim the menu system which controls feature access. The advantage of this approach is that user permissions can be modified by an administrator during typical user maintenance. Likewise, the permissions required to access a resource can be modified via an administrator portal. Application of the two permission sets is performed by the `MenuManager` resulting in a security-trimmed menu system. Furthermore, the trimmed menu system sent to the client does not provide hints to a malicious actor on potential attack vectors.
 
+As mentioned above, the BFF stored the JWT associated with the authenticated user. The token contains a GUID identifying the user and encoded permissions. Even if an attacker intercepted the token, it is a limited attack vector. Certain API endpoints enforce permission set for access. These are invariant and are applied to administrative-type functions.
+
 #### Horizontal Access Controls
 The article describes horizontal access controls as:
 > Horizontal access controls are mechanisms that restrict access to resources to the users who are specifically allowed to access those resources.<br /><br /> 
 With horizontal access controls, different users have access to a subset of resources of the same type. For example, a banking application will allow a user to view transactions and make payments from their own accounts, but not the accounts of any other user.
+
+Code420 applications support multiple tenants either in a shared or stand-alone database. A user can only access the data associated with the tenant (or tenant hierarchy) to which they are assigned. Tenant access is enforced by the API based on the GUID identifying the user.
+
+This is not part of the demo. It is mentioned here because of the consideration it should be given in your application.
 
 
 
