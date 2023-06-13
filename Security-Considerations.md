@@ -37,14 +37,14 @@ This is a broad category covering 34 dimensions. PortSwigger is another source o
 
 The PortSwigger article defines three types of access control issues. The following discusses two of them and how the demo mitigates these issues:
 
-- Vertical Access Controls<br />
+#### Vertical Access Controls
 The article describes vertical access controls as:
 > Vertical access controls are mechanisms that restrict access to sensitive functionality that is not available to other types of users. 
 <br /><br />
 With vertical access controls, different types of users have access to different application functions. For example, an administrator might be able to modify or delete any user's account, while an ordinary user has no access to these actions. Vertical access controls can be more fine-grained implementations of security models designed to enforce business policies such as separation of duties and least privilege.
 
 
-- Horizontal Access Controls<br />
+#### Horizontal Access Controls
 The article describes horizontal access controls as:
 > Horizontal access controls are mechanisms that restrict access to resources to the users who are specifically allowed to access those resources.<br /><br /> 
 With horizontal access controls, different users have access to a subset of resources of the same type. For example, a banking application will allow a user to view transactions and make payments from their own accounts, but not the accounts of any other user.
