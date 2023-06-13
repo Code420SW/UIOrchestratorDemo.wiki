@@ -38,3 +38,11 @@ Verification of all the Referenced objects should be done.
 Tokens should be generated in such a way that they should only be mapped to the user and should not be public.
 Use random identifiers so that it will be a little bit hard to guess for attackers. 
 Validation of user input should be properly implemented.
+
+https://owasp.org/www-project-top-ten/
+
+https://owasp.org/Top10/A01_2021-Broken_Access_Control/
+
+
+
+
