@@ -32,7 +32,7 @@ The [Open Worldwide Application Security Project (OWASP)](https://owasp.org/abou
 Periodically OWASP publishes their [Top 10 Web Application Security Risks](https://owasp.org/www-project-top-ten/) survey. In the 2021 survey the Broken Access Control category jumped to the top of the list.
 
 
-<img width="468" alt="QWASP Top 10" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/eecfc835-0967-4abf-a7bc-8fed727742a5">
+<img width="600" alt="QWASP Top 10" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/eecfc835-0967-4abf-a7bc-8fed727742a5">
 
 
 
