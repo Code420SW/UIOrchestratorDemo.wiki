@@ -5,6 +5,7 @@ Periodically OWASP publishes their [Top 10 Web Application Security Risks](https
 
 <img width="700" alt="OWASP Top 10" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/eecfc835-0967-4abf-a7bc-8fed727742a5">
 
+
 This is a broad category covering 34 dimensions which are detailed [here](https://owasp.org/Top10/A01_2021-Broken_Access_Control/). QWASP defines Broken Access Control as:
 > Access control enforces policy such that users cannot act outside of their intended permissions. Failures typically lead to unauthorized information disclosure, modification, or destruction of all data or performing a business function outside the user's limits.
 
