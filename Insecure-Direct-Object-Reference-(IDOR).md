@@ -8,6 +8,11 @@ OWASP provides this cheat sheet: [Insecure Direct Object Reference Prevention Ch
 
 Wikipedia has links to great articles about IDORs found in the wild: [Insecure direct object reference](https://en.wikipedia.org/wiki/Insecure_direct_object_reference)
 
+Here is a mind map of all types of IDOR attack techniques:
+<img width="700" alt="IDOR Techniques" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/8c790e05-dd56-4d6b-9b6f-ded74740cbb3">
+<br />[Source](https://xmind.app/m/CSKSWZ/#) 
+
+
 Impacts of IDOR Vulnerability
 - Exposure of Confidential Information:<br />When the attacker will have control over your account via this vulnerability, it is obvious that an attacker will be able to come across your personal information.
 - Authentication Bypass:<br />As the attacker can have access to millions of accounts with this vulnerability, it will be a type of Authentication bypass mechanism.
@@ -21,7 +26,3 @@ Remediation of IDOR Vulnerability
 - Tokens should be generated in such a way that they should only be mapped to the user and should not be public.
 - Use random identifiers so that it will be a little bit hard to guess for attackers. 
 - Validation of user input should be properly implemented.
-
-Here is a mind map of all types of IDOR attack techniques:
-<img width="700" alt="IDOR Techniques" src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/8c790e05-dd56-4d6b-9b6f-ded74740cbb3">
-<br />[Source](https://xmind.app/m/CSKSWZ/#) 
