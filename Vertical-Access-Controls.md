@@ -1,9 +1,9 @@
 The PortSwigger article [Access control vulnerabilities and privilege escalation](https://portswigger.net/web-security/access-control) article describes vertical access controls as:
-
+<br />
 > Vertical access controls are mechanisms that restrict access to sensitive functionality that is not available to other types of users. 
 <br /><br />
 With vertical access controls, different types of users have access to different application functions. For example, an administrator might be able to modify or delete any user's account, while an ordinary user has no access to these actions. Vertical access controls can be more fine-grained implementations of security models designed to enforce business policies such as separation of duties and least privilege.
-
+<br />
 Though there are different types of violations that fall into this category, the focus here is on vertical privilege escalation in which a user can gain access to functionality that they are not permitted to access. This is primarily an authorization issue.
 
 Blazor supports authentication with the `AuthenticationStateProvider` service provider and authorization via the `AuthorizeView` component[^1] which accepts one or more roles (assigned as a claim in the `AuthenticationStateProvider`). The `AuthorizeView` components renders its child contents based on adherence to the specified roles.
