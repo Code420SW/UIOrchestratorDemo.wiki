@@ -12,4 +12,15 @@ This project demonstrates one of the methods Code420 uses to improve security in
 </figure
 <br />
 
+***
 
+### Demo Application Structure
+As mentioned earlier, the demo application uses the Backend for Frontend (BFF) pattern.
+- The client (browser) connects to the BFF (Blazor Server)
+- The BFF is responsible for UI-related concerns and relies on backend APIs to manage all business aspects of the application
+- The API relies on additional external APIs as needed to support the business logic
+- Each BFF session (one per client) stores a JSON Web Token (JWT) reflecting an authenticated user's permission.
+
+The security concerns addressed by the demo lie between the client and BFF. It is assumed that since the developer has full control over the deployment of the BFF and API, they can easily harden against security issues. The same cannot be said about the client-BFF relationship: data sent to the client is no longer in the application's control.
+
+Fair warning: Some of the following is opinionated.
