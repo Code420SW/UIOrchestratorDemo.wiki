@@ -9,10 +9,10 @@ OWASP provides this cheat sheet: [Insecure Direct Object Reference Prevention Ch
 Wikipedia has links to great articles about IDORs found in the wild: [Insecure direct object reference](https://en.wikipedia.org/wiki/Insecure_direct_object_reference)
 
 Impacts of IDOR Vulnerability
-- Exposure of Confidential Information: When the attacker will have control over your account via this vulnerability, it is obvious that an attacker will be able to come across your personal information.
-- Authentication Bypass: As the attacker can have access to millions of accounts with this vulnerability, it will be a type of Authentication bypass mechanism.
-- Alteration of Data: An attacker may have privileges to access your data and alter it. By this, an attacker may have permission to make changes to your data, which may lead to the manipulation of records.
-- Account Takeover: While an attacker may have multiple access to user accounts just by changing the “UID” values, this will lead to account takeover vulnerability. When one vulnerability leads to another vulnerability(like in this case), It is known as the Chaining of BUGS.
+- Exposure of Confidential Information:<br />When the attacker will have control over your account via this vulnerability, it is obvious that an attacker will be able to come across your personal information.
+- Authentication Bypass:<br />As the attacker can have access to millions of accounts with this vulnerability, it will be a type of Authentication bypass mechanism.
+- Alteration of Data:<br />An attacker may have privileges to access your data and alter it. By this, an attacker may have permission to make changes to your data, which may lead to the manipulation of records.
+- Account Takeover:<br />While an attacker may have multiple access to user accounts just by changing the “UID” values, this will lead to account takeover vulnerability. When one vulnerability leads to another vulnerability(like in this case), It is known as the Chaining of BUGS.
 
 Remediation of IDOR Vulnerability 
 - Developers should avoid displaying private object references such as keys or file names.
