@@ -1,4 +1,4 @@
-The PortSwigger article [Access control vulnerabilities and privilege escalation](https://portswigger.net/web-security/access-control)article describes vertical access controls as:
+The PortSwigger article [Access control vulnerabilities and privilege escalation](https://portswigger.net/web-security/access-control) article describes vertical access controls as:
 
 > Vertical access controls are mechanisms that restrict access to sensitive functionality that is not available to other types of users. 
 <br /><br />
