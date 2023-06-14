@@ -19,7 +19,9 @@ Query parameters are passed through the URL as a mechanism for communicating dat
 
 It is common that data references are tied to repository primary keys. Consider assigning "alias" IDs to sensitive data elements--retain the repository-assigned key but also use a GUID. In the client, the GUID is exposed and used for reference as in the example above. But it will make it hard to guess another user's GUID.
 
+
 ***
+
 
 ### How the Demo Addresses the Issue
 
