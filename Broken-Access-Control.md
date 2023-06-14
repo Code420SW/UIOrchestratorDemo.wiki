@@ -10,6 +10,7 @@ This is a broad category covering 34 dimensions which are detailed [here](https:
 
 The page lists common access control violations, prevention methods, and links to additional resources.
 
-PortSwigger is another source of security information. They cover Broken Access Control in simpler terms here: [Access control vulnerabilities and privilege escalation](https://portswigger.net/web-security/access-control).
+PortSwigger is another source of security information. They cover Broken Access Control in simpler terms here: [Access control vulnerabilities and privilege escalation](https://portswigger.net/web-security/access-control) that includes the statement:
+> Broken access controls are a commonly encountered and often critical security vulnerability. Design and management of access controls is a complex and dynamic problem that applies business, organizational, and legal constraints to a technical implementation. Access control design decisions have to be made by humans, not technology, and the potential for errors is high.
 
 The PortSwigger article defines three types of access control issues. The following discusses two of them and how the demo mitigates these issues:
