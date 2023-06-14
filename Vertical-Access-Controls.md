@@ -14,6 +14,14 @@ In the demo you will see that access to resources is gated by a set of permissio
 
 Just to be clear, security-trimmed menus are a subset of the available menus. One approach to security trimming is to "hide" menu items to which the user's permission to not allow access. This approach can leak information to the client that a malicious attacker can use. Instead, the `MenuManager` builds a subset of the valid menus and this is rendered in the client.
 
+As a side note, if an application needs to gate content similar to what `AuthorizeView` does, the user's permissions are stored in the `UserCredentials` object. For example (on an Orchestrator Tab component):
+```
+   @if (OrchestratorRef.UserHasPermission("AccessAll"))
+   {
+       <p>You have the 'AccessAll' permission</p>
+   }
+```
+
 <br /><br /><br />
 [^1] The `AuthorizeRouteView` component is also available to control execution flow based on the `AuthenticationStateProvider`. But this is more of a state machine component based on the state of the authentication process.
 
