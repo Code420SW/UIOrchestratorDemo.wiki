@@ -13,4 +13,9 @@ The page lists common access control violations, prevention methods, and links t
 PortSwigger is another source of security information. They cover Broken Access Control in simpler terms here: [Access control vulnerabilities and privilege escalation](https://portswigger.net/web-security/access-control) that includes the statement:
 > Broken access controls are a commonly encountered and often critical security vulnerability. Design and management of access controls is a complex and dynamic problem that applies business, organizational, and legal constraints to a technical implementation. Access control design decisions have to be made by humans, not technology, and the potential for errors is high.
 
-The PortSwigger article defines three types of access control issues. The following discusses two of them and how the demo mitigates these issues:
+The PortSwigger article defines three types of access control issues which are covered in these sections:
+- [Vertical Access Controls](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Vertical-Access-Controls)
+- [Horizontal Access Controls](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Horizontal-Access-Controls)
+- [Insecure Direct Object Reference](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Insecure-Direct-Object-Reference-(IDOR))
+
+There is a good YouTube recording from NDC Security 2023 on the subject: [What happens if I change this URI… oooooh - Halvor Sakshaug](https://www.youtube.com/watch?v=dtbBxa09Fxk&t=231s)
