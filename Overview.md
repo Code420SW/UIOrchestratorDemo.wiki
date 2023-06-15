@@ -20,7 +20,7 @@ Code420 typically uses the Backend for Frontend (BFF) pattern for its SaaS appli
  
 <br />
 <figure>
-<img src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/0bbdcd69-6abb-4598-86d7-b2c1f4b35040" width=50% height=50%>
+<img src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/0bbdcd69-6abb-4598-86d7-b2c1f4b35040" width=75% height=75%>
 <br />
 <figcaption>Source: MS Build 2023, "What's new in .NET 8 for web frontend, backends and futures</figcaption>
 </figure>
