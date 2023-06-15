@@ -1,4 +1,8 @@
-Blazor is gaining popularity as a framework to render web applications leveraging the mature C# language and a rich collection of support libraries to enable developers to deliver robust solutions. Like many web applications, Blazor renders single-page applications (SPA) utilizing the @page directives to facilitate navigation and query parameters to pass data between otherwise disparate pages.
+Broken Access Control vulnerabilities leaped to the top of the most recent OWASP 10 Web Application Security Risks in their most recent survey. This vulnerability covers numerous categories which can be grouped as Vertical Access Controls and Horizontal Access Controls issues. The intent of this demo is to show how Code420 mitigates security issues in the context of the Blazor framework.
+
+Insecure Direct Object Reference (IDOR) is a class of vulnerabilities that cuts across Vertical and Horizontal Access Controls. This is the fuzziest and less commonly addressed vulnerability since it pits the creativity of the attacker to construct something from the data elements exposed by the client. The demo primarily focuses on IDORs.
+
+Blazor is gaining popularity as a framework to render web applications leveraging the mature C# language and a rich collection of support libraries to enable developers to deliver robust solutions. Like many web applications, Blazor renders single-page applications (SPA) to a client (browser) and, as with most web applications, utilizes the `@page` directives for inter-page navigation and, in many cases, query parameters to pass data between otherwise disparate pages.
 
 This project demonstrates one of the methods Code420 uses to improve security in its Blazor applications. Many elements are included in the demonstration but the primary focus is security.
 
