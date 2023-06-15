@@ -9,6 +9,7 @@ This project demonstrates one of the methods Code420 uses to improve security in
 This wiki documents all aspects of the demo codebase and the code itself contains lots of comments to facilitate spelunking. However, to assist you in finding the salient elements in the wiki:
 - The [Security Considerations](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Security-Considerations) section discusses the vulnerabilities mentioned above and contains links to additional sources.
 - The [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator) section summarizes how Code420 addresses IDOR vulnerabilities.
+- Pay attention to the [Syncfusion](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Syncfusion-Component-Library) section about needing a license to run the demo.
 
 The balance of sections provides a deeper dive into the elements that comprise the UI Orchestrator.
 
