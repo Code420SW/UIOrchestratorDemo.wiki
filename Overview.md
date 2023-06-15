@@ -6,8 +6,18 @@ Blazor is gaining popularity as a framework to render web applications leveragin
 
 This project demonstrates one of the methods Code420 uses to improve security in its Blazor applications. Many elements are included in the demonstration but the primary focus is security.
 
+This wiki documents all aspects of the demo codebase and the code itself contains lots of comments to facilitate spelunking. However, to assist you in finding the salient elements in the wiki:
+- The [Security Considerations](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Security-Considerations) section discusses the vulnerabilities mentioned above.
+- The [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator) section summarizes how Code420 addresses IDOR vulnerabilities.
 
+The balance of sections provides a deeper dive into the elements that comprise the UI Orchestrator.
 
+***
+
+### Demo Application Structure
+
+Code420 typically uses the Backend for Frontend (BFF) pattern for its SaaS application which supports multi-tenant configurations for its client base. Authentication, authorization, and data isolation are always top-of-mind.
+ 
 <br />
 <figure>
 <img src="https://github.com/Code420SW/UIOrchestratorDemo/assets/97139631/0bbdcd69-6abb-4598-86d7-b2c1f4b35040" width=50% height=50%>
@@ -16,9 +26,6 @@ This project demonstrates one of the methods Code420 uses to improve security in
 </figure
 <br />
 
-***
-
-### Demo Application Structure
 As mentioned earlier, the demo application uses the Backend for Frontend (BFF) pattern.
 - The client (browser) connects to the BFF (Blazor Server)
 - The BFF is responsible for UI-related concerns and relies on backend APIs to manage all business aspects of the application
