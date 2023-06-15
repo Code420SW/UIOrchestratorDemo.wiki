@@ -34,4 +34,7 @@ The Backend for Frontend (BFF) pattern in the demo has the following workflow:
 
 The security concerns addressed by the demo lie between the client and BFF. It is assumed that since the developer has full control over the deployment of the BFF and API, they can easily harden against security vulnerabilities. The same cannot be said about the client-BFF relationship: data sent to the client is no longer in the application's control.
 
-Fair warning: Some elements of the demo are opinionated. 
+Fair warning: Some elements of the demo are opinionated. The structure of the demo UI can be what you want it to be. Using a tabbed interface to containerize non-addressable razor pages (those without a `@page` directive) is typical of our apps though the concept of containerization is the key takeaway. There are many ways to implement this concept.
+
+
+
