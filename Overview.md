@@ -7,7 +7,7 @@ Blazor is gaining popularity as a framework to render web applications leveragin
 This project demonstrates one of the methods Code420 uses to improve security in its Blazor applications. Many elements are included in the demonstration but the primary focus is security.
 
 This wiki documents all aspects of the demo codebase and the code itself contains lots of comments to facilitate spelunking. However, to assist you in finding the salient elements in the wiki:
-- The [Security Considerations](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Security-Considerations) section discusses the vulnerabilities mentioned above.
+- The [Security Considerations](https://github.com/Code420SW/UIOrchestratorDemo/wiki/Security-Considerations) section discusses the vulnerabilities mentioned above and contains links to additional sources.
 - The [UI Orchestrator](https://github.com/Code420SW/UIOrchestratorDemo/wiki/UI-Orchestrator) section summarizes how Code420 addresses IDOR vulnerabilities.
 
 The balance of sections provides a deeper dive into the elements that comprise the UI Orchestrator.
@@ -24,14 +24,14 @@ Code420 typically uses the Backend for Frontend (BFF) pattern for its SaaS appli
 <br />
 <figcaption>Source: MS Build 2023, "What's new in .NET 8 for web frontend, backends and futures</figcaption>
 </figure
-<br />
+<br /><br />
 
-As mentioned earlier, the demo application uses the Backend for Frontend (BFF) pattern.
+The Backend for Frontend (BFF) pattern in the demo has the following workflow:
 - The client (browser) connects to the BFF (Blazor Server)
 - The BFF is responsible for UI-related concerns and relies on backend APIs to manage all business aspects of the application
-- The API relies on additional external APIs as needed to support the business logic
-- Each BFF session (one per client) stores a JSON Web Token (JWT) reflecting an authenticated user's permission.
+- The API (not part of the demo) relies on additional external APIs as needed to support the business logic
+- Each BFF session (one per client) stores a JSON Web Token (JWT) reflecting an authenticated user's authorization (permissions) which govern all aspects of the client-BFF conversations and gate conversations between the BFF and API.
 
-The security concerns addressed by the demo lie between the client and BFF. It is assumed that since the developer has full control over the deployment of the BFF and API, they can easily harden against security issues. The same cannot be said about the client-BFF relationship: data sent to the client is no longer in the application's control.
+The security concerns addressed by the demo lie between the client and BFF. It is assumed that since the developer has full control over the deployment of the BFF and API, they can easily harden against security vulnerabilities. The same cannot be said about the client-BFF relationship: data sent to the client is no longer in the application's control.
 
-Fair warning: Some of the following is opinionated.
+Fair warning: Some elements of the demo are opinionated. 
