@@ -37,5 +37,9 @@ The security concerns addressed by the demo lie between the client and BFF. It i
 
 Fair warning: Some elements of the demo are opinionated. The structure of the demo UI can be what you want it to be. Using a tabbed interface to containerize non-addressable razor pages (those without a `@page` directive) is typical of our apps though the concept of containerization is the key takeaway. There are many ways to implement this concept.
 
-
+A final word about the demo. This is NOT intended to be a framework you use to develop Blazor applications. It demonstrates concepts you may use in your application. If you are looking for a framework, may exist ranging from:
+- [Oqtane](https://github.com/oqtane/oqtane.framework)<br />
+Oqtane is a CMS and Application Framework. It leverages Blazor, an open source and cross-platform web UI framework for building single-page apps using .NET and C# instead of JavaScript. Blazor apps are composed of reusable web UI components implemented using C#, HTML, and CSS. Both client and server code is written in C#, allowing you to share code and libraries.
+- [BlazorPlate](https://www.blazorplate.net/)<br />
+BlazorPlate is a project template for startups that utilizes .NET 7 and Blazor WASM to provide developers with commonly used boilerplate code in many .NET projects with minimal customization.
 
